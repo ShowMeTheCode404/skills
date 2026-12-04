@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>蓝花楹花季 · 昆明站 — 微缩沙盘</title>
+    <script type="module" crossorigin src="./assets/index-DcyfpCps.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-kJa_Ws5-.css">
+  </head>
+  <body>
+    <div id="stage-wrap">
+      <canvas id="scene"></canvas>
+    </div>
+
+    <aside class="poem" aria-hidden="true">
+      <div class="poem__eyebrow">KUNMING · JACARANDA STATION</div>
+      <h1 class="poem__title">蓝花楹<br /><span>花季车站</span></h1>
+      <div class="poem__rule"></div>
+      <p class="poem__lines">
+        四月的风从站台穿过，<br />
+        紫色花雾落满长椅。<br />
+        等一班很慢的车，<br />
+        也等一场不赶时间的花雨。
+      </p>
+      <div class="poem__foot">手作微缩沙盘 · 第三视角</div>
+    </aside>
+
+    <div class="mode-switch" id="mode-switch" role="group" aria-label="光照模式">
+      <span class="mode-switch__label">光线</span>
+      <button class="mode-btn is-active" data-mode="day">晴日</button>
+      <button class="mode-btn" data-mode="dusk">晚霞</button>
+      <button class="mode-btn" data-mode="night">花夜</button>
+    </div>
+
+    <div class="actions">
+      <button class="action-btn" id="btn-ticket">
+        <span class="action-btn__dot"></span>领取花票
+      </button>
+      <button class="action-btn action-btn--ghost" id="btn-reset">回到全景</button>
+    </div>
+
+    <div class="hint" id="hint">拖拽旋转 · 滚轮缩放 · 右键平移 · 点击树冠摇落花瓣</div>
+
+    <section class="poster-panel is-hidden" id="poster-panel">
+      <div class="poster-panel__meta">
+        <span id="poster-index">01 / 03</span>
+        <span>蓝花楹花季 · 站台海报</span>
+      </div>
+      <div class="poster-panel__controls">
+        <button id="poster-prev" class="ghost-btn" aria-label="上一页">←</button>
+        <button id="poster-next" class="ghost-btn" aria-label="下一页">→</button>
+        <button id="poster-close" class="ghost-btn ghost-btn--wide">返回场景</button>
+      </div>
+    </section>
+
+    <section class="ticket-panel is-hidden" id="ticket-panel">
+      <div class="ticket-panel__card">
+        <div class="ticket-panel__eyebrow">JACARANDA SEASON TICKET</div>
+        <p id="ticket-tip">轻拖车票右侧副券，感受纸张的阻力，撕下留作纪念。</p>
+        <div class="ticket-panel__row">
+          <span class="ticket-panel__serial">NO. KM-0426</span>
+          <button id="ticket-close" class="ghost-btn">收起车票</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast"></div>
+
+    <div class="loader" id="loader">
+      <div class="loader__inner">
+        <div class="loader__petal"></div>
+        <div class="loader__text">正在搭起这座小小车站…</div>
+      </div>
+    </div>
+
+  </body>
+</html>
